@@ -1,0 +1,192 @@
+[
+    {
+        "timestamp": "2026-07-01 02:31:46",
+        "material": "Batu Sedimen",
+        "kec_p": 4.3,
+        "kec_s": 2.8,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 56.19,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 01:48:18",
+        "material": "Batu Sedimen",
+        "kec_p": 4.3,
+        "kec_s": 2.8,
+        "waktu_p": 5.5,
+        "waktu_s": 12.5,
+        "hasil_jarak": 56.19,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 01:43:24",
+        "material": "Batu Sedimen",
+        "kec_p": 4.3,
+        "kec_s": 2.8,
+        "waktu_p": 5.5,
+        "waktu_s": 12.5,
+        "hasil_jarak": 56.19,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 01:33:02",
+        "material": "Batu Sedimen",
+        "kec_p": 4.0,
+        "kec_s": 2.5,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 46.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 01:29:39",
+        "material": "Batu Sedimen",
+        "kec_p": 4.0,
+        "kec_s": 2.5,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 46.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 01:20:04",
+        "material": "Batu Sedimen",
+        "kec_p": 4.0,
+        "kec_s": 2.5,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 46.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 01:14:15",
+        "material": "Batu Sedimen",
+        "kec_p": 4.0,
+        "kec_s": 2.5,
+        "waktu_p": 5.5,
+        "waktu_s": 12.5,
+        "hasil_jarak": 46.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 01:12:15",
+        "material": "Batu Sedimen",
+        "kec_p": 4.0,
+        "kec_s": 2.5,
+        "waktu_p": 5.5,
+        "waktu_s": 12.5,
+        "hasil_jarak": 46.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 00:42:07",
+        "material": "Batu Sedimen",
+        "kec_p": 4.0,
+        "kec_s": 2.5,
+        "waktu_p": 5.5,
+        "waktu_s": 12.5,
+        "hasil_jarak": 46.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 00:41:55",
+        "material": "Batu Sedimen",
+        "kec_p": 4.0,
+        "kec_s": 2.5,
+        "waktu_p": 5.5,
+        "waktu_s": 12.5,
+        "hasil_jarak": 46.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 00:39:51",
+        "material": "Batu Sedimen",
+        "kec_p": 3.5,
+        "kec_s": 2.0,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 32.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 00:15:34",
+        "material": "Batu Sedimen",
+        "kec_p": 3.5,
+        "kec_s": 2.0,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 32.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 00:13:31",
+        "material": "Batu Sedimen",
+        "kec_p": 3.5,
+        "kec_s": 2.0,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 32.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 00:11:21",
+        "material": "Batu Sedimen",
+        "kec_p": 3.5,
+        "kec_s": 2.0,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 32.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-07-01 00:11:03",
+        "material": "Batu Sedimen",
+        "kec_p": 3.5,
+        "kec_s": 2.0,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 32.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-06-30 21:49:24",
+        "material": "Batu Sedimen",
+        "kec_p": 3.5,
+        "kec_s": 2.0,
+        "waktu_p": 5.5,
+        "waktu_s": 12.5,
+        "hasil_jarak": 32.67,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-06-30 21:29:39",
+        "material": "Batu Sedimen",
+        "kec_p": 3.0,
+        "kec_s": 1.5,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 21.0,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-06-24 08:01:46",
+        "material": "Batu Sedimen",
+        "kec_p": 3.0,
+        "kec_s": 1.5,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 21.0,
+        "selisih_waktu": 7.0
+    },
+    {
+        "timestamp": "2026-06-22 02:59:39",
+        "material": "Batu Sedimen",
+        "kec_p": 3.0,
+        "kec_s": 1.5,
+        "waktu_p": 5.0,
+        "waktu_s": 12.0,
+        "hasil_jarak": 21.0,
+        "selisih_waktu": 7.0
+    }
+]
